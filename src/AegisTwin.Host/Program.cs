@@ -24,6 +24,10 @@ builder.Services.AddSingleton<MqttGatewayService>();
 
 var app = builder.Build();
 
+app.UseDefaultFiles();
+app.UseStaticFiles();
+
+
 // Подключаем MQTT-шлюз при старте приложения
 var gateway = app.Services.GetRequiredService<MqttGatewayService>();
 await gateway.StartAsync();
