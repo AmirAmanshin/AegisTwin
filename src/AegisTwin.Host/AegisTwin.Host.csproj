@@ -6,4 +6,14 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="StackExchange.Redis" Version="3.6.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AegisTwin.Core\AegisTwin.Core.csproj" />
+    <ProjectReference Include="..\AegisTwin.Gateway\AegisTwin.Gateway.csproj" />
+    <ProjectReference Include="..\AegisTwin.Shadow\AegisTwin.Shadow.csproj" />
+  </ItemGroup>
+
 </Project>

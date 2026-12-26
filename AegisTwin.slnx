@@ -6,7 +6,6 @@
     <Project Path="src/AegisTwin.Rules/AegisTwin.Rules.csproj" />
     <Project Path="src/AegisTwin.Scripting/AegisTwin.Scripting.csproj" />
     <Project Path="src/AegisTwin.Shadow/AegisTwin.Shadow.csproj" />
-    <Project Path="src/AegisTwin.Simulator/AegisTwin.Simulator.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/AegisTwin.Tests/AegisTwin.Tests.csproj" />

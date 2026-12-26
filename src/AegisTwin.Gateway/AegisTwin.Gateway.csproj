@@ -10,4 +10,8 @@
     <PackageReference Include="MQTTnet" Version="5.2.0.1603" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\AegisTwin.Core\AegisTwin.Core.csproj" />
+  </ItemGroup>
+
 </Project>
