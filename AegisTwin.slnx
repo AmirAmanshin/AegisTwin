@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AegisTwin.Core/AegisTwin.Core.csproj" />
+    <Project Path="src/AegisTwin.Gateway/AegisTwin.Gateway.csproj" />
+    <Project Path="src/AegisTwin.Host/AegisTwin.Host.csproj" />
+    <Project Path="src/AegisTwin.Rules/AegisTwin.Rules.csproj" />
+    <Project Path="src/AegisTwin.Scripting/AegisTwin.Scripting.csproj" />
+    <Project Path="src/AegisTwin.Shadow/AegisTwin.Shadow.csproj" />
+    <Project Path="src/AegisTwin.Simulator/AegisTwin.Simulator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AegisTwin.Tests/AegisTwin.Tests.csproj" />
+  </Folder>
+</Solution>
